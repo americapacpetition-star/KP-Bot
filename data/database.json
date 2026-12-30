@@ -1,0 +1,96 @@
+{
+    "bots": {
+        "8911151467": {
+            "id": 8911151467,
+            "name": "Meta Financial AI Support",
+            "username": "MetafinancialAi_SupportBot",
+            "token": "9fe4f5f5d5fa26e9a38e9234:6138f523f9e98b14ba635671c634f3bb:056dd0ff5785aea7e1589746a8bb2da1db29e86112b5058568599520df98309a00fd448c6e60e5ff840ee1fff583",
+            "welcomeMessage": "👋 Welcome to Meta Financial AI Support.\n\nWhat can this bot do? 🔍\n\nLodge your complaint below and send it to open a support ticket.",
+            "agents": [
+                2046058703
+            ],
+            "created": "2026-09-21T18:08:12.534Z",
+            "tickets": {
+                "58975658": {
+                    "id": 58975658,
+                    "userId": 8390115643,
+                    "name": "Willson",
+                    "username": "mrWilson250",
+                    "status": "CLOSED",
+                    "created": "2026-09-21T18:09:23.828Z",
+                    "messages": [
+                        {
+                            "from": "user",
+                            "type": "text",
+                            "content": "hello",
+                            "date": "2026-09-21T18:09:23.837Z"
+                        },
+                        {
+                            "from": "user",
+                            "type": "text",
+                            "content": "i need hep",
+                            "date": "2026-09-21T18:09:31.873Z"
+                        },
+                        {
+                            "from": "user",
+                            "type": "text",
+                            "content": "hello",
+                            "date": "2026-09-21T18:16:55.897Z"
+                        },
+                        {
+                            "from": "user",
+                            "type": "text",
+                            "content": "i need help",
+                            "date": "2026-09-21T18:20:10.918Z"
+                        },
+                        {
+                            "from": "user",
+                            "type": "text",
+                            "content": "reply me",
+                            "date": "2026-09-21T18:20:13.893Z"
+                        },
+                        {
+                            "from": "admin",
+                            "type": "text",
+                            "content": "Okay, Send ss",
+                            "date": "2026-09-21T18:21:23.828Z"
+                        }
+                    ],
+                    "closedAt": "2026-09-21T18:22:52.749Z",
+                    "closedBy": 2046058703
+                },
+                "58975659": {
+                    "id": 58975659,
+                    "userId": 8390115643,
+                    "name": "Willson",
+                    "username": "mrWilson250",
+                    "status": "CLOSED",
+                    "created": "2026-09-21T18:23:12.707Z",
+                    "messages": [
+                        {
+                            "from": "user",
+                            "type": "text",
+                            "content": "oya, i don start am again",
+                            "date": "2026-09-21T18:23:12.710Z"
+                        },
+                        {
+                            "from": "admin",
+                            "type": "text",
+                            "content": "Good boy",
+                            "date": "2026-09-21T18:24:57.443Z"
+                        },
+                        {
+                            "from": "user",
+                            "type": "text",
+                            "content": "mad man",
+                            "date": "2026-09-21T18:25:04.277Z"
+                        }
+                    ],
+                    "closedAt": "2026-09-21T18:25:17.333Z",
+                    "closedBy": 2046058703
+                }
+            }
+        }
+    },
+    "lastTicket": 58975659
+}
